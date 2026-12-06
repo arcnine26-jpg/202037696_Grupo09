@@ -1,7 +1,7 @@
 # 202037696_Grupo09 – Sistema integrado de supervisión industrial
 
 Proyecto de la Tarea 5 del curso **Lenguajes Interpretados (202037696)**, UNAD – ECBTI.
-Autor: José Eugenio Holguín Díaz (desarrollo individual por la Regla de Contingencia de Roles).
+Autor: José Eugenio Holguín Díaz (desarrollo individual por ingreso tardío a la actividad).
 Tutor: Luis Fernando Salas Núñez.
 
 ## Estructura
